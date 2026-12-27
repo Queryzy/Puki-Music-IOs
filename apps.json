@@ -20,7 +20,7 @@
       "versionDate": "2026-12-27T08:00:00.000000+00:00",
       "versionDescription": "\u2022 Streaming robustness: client IOS pertama (18/18 lolos bot-check)\n\u2022 Urutan IOS -> VISIONOS -> ANDROID_VR -> ANDROID\n\u2022 Fix CDN YouTube paritas 3 platform",
       "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.41/Puki-Music.ipa",
-      "size": 1696683,
+      "size": 1697555,
       "screenshotURLs": [],
       "versions": [
         {
@@ -28,8 +28,8 @@
           "date": "2026-12-27T08:00:00.000000+00:00",
           "localizedDescription": "Puki Music iOS v1.0.41 Release Update",
           "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.41/Puki-Music.ipa",
-          "size": 0,
-          "sha256": "",
+          "size": 1697555,
+          "sha256": "db0c56b4e0848d339bc86a0fa3faea0edba3ca11a42a6d423cd4894f354db5dd",
           "minOSVersion": "16.0"
         },
         {

@@ -2130,6 +2130,18 @@ struct ChangelogSheetView: View {
                 
                 ScrollView {
                     VStack(alignment: .leading, spacing: 18) {
+                        // v1.0.41 Card
+                        releaseCard(
+                            version: "v1.0.41 (Build 41)",
+                            date: "27 Desember 2026",
+                            badge: "STREAMING ROBUSTNESS",
+                            changes: [
+                                "Hasil riset live streaming: client VISIONOS kena bot-check \"Sign in to confirm you're not a bot\" di banyak lagu (hanya 1/6 lagu lolos), sedangkan client IOS 20.10.4 (deviceModel iPhone16,2) lolos 18/18 lagu + CDN streaming HTTP 206.",
+                                "Urutan resolver baru: IOS -> VISIONOS -> ANDROID_VR -> ANDROID. Streaming jalan di IP mana pun (home, datacenter, VPN).",
+                                "Catatan: client ANDROID sudah tidak mengembalikan direct URL (butuh PoToken), ANDROID_VR kena bot-check sama seperti VISIONOS."
+                            ]
+                        )
+
                         // v1.0.40 Card
                         releaseCard(
                             version: "v1.0.40 (Build 40)",

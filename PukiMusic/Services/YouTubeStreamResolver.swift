@@ -229,7 +229,28 @@ class YouTubeStreamResolver {
             return nil
         }
         
-        // 0. Coba VISIONOS client (workaround SABR enforcement YouTube, 1:1 NewPipeExtractor 0.27.2 PR #1508)
+        // 0. Coba IOS client (paling robust: lolos bot-check "Sign in to confirm you're not a bot", itag 140 m4a direct URL)
+        let iosBody: [String: Any] = [
+            "context": [
+                "client": [
+                    "clientName": "IOS",
+                    "clientVersion": "20.10.4",
+                    "deviceModel": "iPhone16,2",
+                    "hl": "en",
+                    "gl": "US"
+                ]
+            ],
+            "videoId": videoId,
+            "contentCheckOk": true,
+            "racyCheckOk": true
+        ]
+        
+        if let iosUrl = await fetchDirectStream(url: playerUrl, body: iosBody, isPureAudioPreferred: true) {
+            streamCache[videoId] = (url: iosUrl, timestamp: Date())
+            return iosUrl
+        }
+        
+        // 1. Coba VISIONOS client (workaround SABR enforcement YouTube, 1:1 NewPipeExtractor 0.27.2 PR #1508)
         let visionBody: [String: Any] = [
             "context": [
                 "client": [

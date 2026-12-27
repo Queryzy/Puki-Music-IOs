@@ -16,13 +16,22 @@
       "iconURL": "https://raw.githubusercontent.com/Queryzy/Puki-Music-IOs/main/PukiMusic/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "FF5E3A",
       "category": "music",
-      "version": "1.0.39",
-      "versionDate": "2026-11-01T09:11:41.931650+00:00",
+      "version": "1.0.40",
+      "versionDate": "2026-12-27T09:02:06.255443+00:00",
       "versionDescription": "\u2022 CJK Romaji Lyrics Engine 1:1 Parity\n\u2022 Multi-Tier LRCLIB Query Fallback\n\u2022 Author standardisation",
-      "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.39/Puki-Music.ipa",
-      "size": 1695772,
+      "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.40/Puki-Music.ipa",
+      "size": 1696683,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.40",
+          "date": "2026-12-27T09:02:06.255443+00:00",
+          "localizedDescription": "Puki Music iOS v1.0.40 Release Update",
+          "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.40/Puki-Music.ipa",
+          "size": 1696683,
+          "sha256": "157bfa9644c70fecf893b5c7d88995772f942450622148428ad3ab11ad413662",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.39",
           "date": "2026-11-01T09:11:41.931650+00:00",
@@ -102,15 +111,6 @@
           "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.31/Puki-Music.ipa",
           "size": 1634121,
           "sha256": "ce62d096e0cc6a00a3fc83975f37d1468df59aae2c64bb8bf77bc88eabe8a63c",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.30",
-          "date": "2026-10-24T07:14:10.717911+00:00",
-          "localizedDescription": "Puki Music iOS v1.0.30 Release Update",
-          "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.30/Puki-Music.ipa",
-          "size": 1633989,
-          "sha256": "e10e410b9f5165e729f16d3aeb773580fc262d2bbd48281b1f272edd998f4f45",
           "minOSVersion": "16.0"
         }
       ]

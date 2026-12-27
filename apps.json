@@ -16,13 +16,22 @@
       "iconURL": "https://raw.githubusercontent.com/Queryzy/Puki-Music-IOs/main/PukiMusic/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "FF5E3A",
       "category": "music",
-      "version": "1.0.40",
-      "versionDate": "2026-12-27T09:02:06.255443+00:00",
-      "versionDescription": "\u2022 Fix CDN YouTube: player client VISIONOS pertama (workaround SABR)\n\u2022 Fallback VISIONOS -> ANDROID_VR -> ANDROID\n\u2022 User-Agent Chrome/131",
-      "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.40/Puki-Music.ipa",
-      "size": 1696683,
+      "version": "1.0.41",
+      "versionDate": "2026-12-27T12:08:43.955135+00:00",
+      "versionDescription": "\u2022 CJK Romaji Lyrics Engine 1:1 Parity\n\u2022 Multi-Tier LRCLIB Query Fallback\n\u2022 Author standardisation",
+      "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.41/Puki-Music.ipa",
+      "size": 1697555,
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "1.0.41",
+          "date": "2026-12-27T12:08:43.955135+00:00",
+          "localizedDescription": "Puki Music iOS v1.0.41 Release Update",
+          "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.41/Puki-Music.ipa",
+          "size": 1697555,
+          "sha256": "db0c56b4e0848d339bc86a0fa3faea0edba3ca11a42a6d423cd4894f354db5dd",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.40",
           "date": "2026-12-27T09:02:06.255443+00:00",
@@ -102,15 +111,6 @@
           "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.32/Puki-Music.ipa",
           "size": 1648593,
           "sha256": "521f014c622d17b1744e35b6edb3d57e900f4c03d0f19be7d393defeff400cdf",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.31",
-          "date": "2026-10-24T07:19:22.689460+00:00",
-          "localizedDescription": "Puki Music iOS v1.0.31 Release Update",
-          "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.31/Puki-Music.ipa",
-          "size": 1634121,
-          "sha256": "ce62d096e0cc6a00a3fc83975f37d1468df59aae2c64bb8bf77bc88eabe8a63c",
           "minOSVersion": "16.0"
         }
       ]

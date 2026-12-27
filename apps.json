@@ -18,7 +18,7 @@
       "category": "music",
       "version": "1.0.40",
       "versionDate": "2026-12-27T09:02:06.255443+00:00",
-      "versionDescription": "\u2022 CJK Romaji Lyrics Engine 1:1 Parity\n\u2022 Multi-Tier LRCLIB Query Fallback\n\u2022 Author standardisation",
+      "versionDescription": "\u2022 Fix CDN YouTube: player client VISIONOS pertama (workaround SABR)\n\u2022 Fallback VISIONOS -> ANDROID_VR -> ANDROID\n\u2022 User-Agent Chrome/131",
       "downloadURL": "https://github.com/Queryzy/Puki-Music-IOs/releases/download/v1.0.40/Puki-Music.ipa",
       "size": 1696683,
       "screenshotURLs": [],

@@ -2130,6 +2130,18 @@ struct ChangelogSheetView: View {
                 
                 ScrollView {
                     VStack(alignment: .leading, spacing: 18) {
+                        // v1.0.40 Card
+                        releaseCard(
+                            version: "v1.0.40 (Build 40)",
+                            date: "27 Desember 2026",
+                            badge: "FIX CDN YOUTUBE (SABR)",
+                            changes: [
+                                "Fix Akses CDN YouTube: Tambah player client VISIONOS (clientVersion 1.04, deviceModel RealityDevice17,1) sebagai prioritas pertama resolver, workaround SABR enforcement YouTube (paritas NewPipeExtractor 0.27.2 / PR #1508 di Android).",
+                                "Urutan Fallback: VISIONOS -> ANDROID_VR -> ANDROID standard, jadi kalau satu client ditolak CDN masih ada jalur lain.",
+                                "User-Agent dinaikkan ke Chrome/131 di semua request YouTube (sebelumnya Chrome/120 & Chrome/124)."
+                            ]
+                        )
+
                         // v1.0.39 Card
                         releaseCard(
                             version: "v1.0.39 (Build 39)",

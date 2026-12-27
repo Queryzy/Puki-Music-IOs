@@ -129,7 +129,7 @@ class YouTubeStreamResolver {
         }
         
         var req = URLRequest(url: url)
-        req.setValue("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36", forHTTPHeaderField: "User-Agent")
+        req.setValue("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36", forHTTPHeaderField: "User-Agent")
         req.setValue("id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7", forHTTPHeaderField: "Accept-Language")
         req.timeoutInterval = 8
         
@@ -227,6 +227,27 @@ class YouTubeStreamResolver {
         
         guard let playerUrl = URL(string: "https://www.youtube.com/youtubei/v1/player?prettyPrint=false") else {
             return nil
+        }
+        
+        // 0. Coba VISIONOS client (workaround SABR enforcement YouTube, 1:1 NewPipeExtractor 0.27.2 PR #1508)
+        let visionBody: [String: Any] = [
+            "context": [
+                "client": [
+                    "clientName": "VISIONOS",
+                    "clientVersion": "1.04",
+                    "deviceModel": "RealityDevice17,1",
+                    "hl": "en",
+                    "gl": "US"
+                ]
+            ],
+            "videoId": videoId,
+            "contentCheckOk": true,
+            "racyCheckOk": true
+        ]
+        
+        if let visionUrl = await fetchDirectStream(url: playerUrl, body: visionBody, isPureAudioPreferred: true) {
+            streamCache[videoId] = (url: visionUrl, timestamp: Date())
+            return visionUrl
         }
         
         // 1. Coba ANDROID_VR Client untuk mendapatkan pure audio adaptive streams (itag 140 m4a / 251 webm)
